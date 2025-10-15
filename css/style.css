@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #888;
+}
+
+.center-box {
+    background: #23272b;
+    margin: 60px auto;
+    padding: 30px 30px 20px 30px;
+    border-radius: 10px;
+    max-width: 900px;
+    box-shadow: 0 0 10px #0002;
+}
+
+label {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 0;
+}
+
+.btn-primary {
+    width: 120px;
+}
+
